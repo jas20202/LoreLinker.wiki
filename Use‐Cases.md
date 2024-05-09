@@ -28,3 +28,10 @@
 - Create, edit and delete places
 - Create, edit and delete species
 - Export???
+
+# Maybe future usecases
+
+- Write short stories and link them to characters, events, places and stories
+- Write full on chapters and connect them
+
+- Add images and connect them
